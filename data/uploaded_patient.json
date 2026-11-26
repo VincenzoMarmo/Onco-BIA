@@ -1,0 +1,31 @@
+{
+  "patient_metadata": {
+    "patient_id": "ONCO-BA-042",
+    "age": 64,
+    "sex": "M",
+    "height_cm": 174.0,
+    "baseline_weight_kg": 72.5,
+    "clinical_stage": "III-B"
+  },
+  "telemetry_streams": [
+    {
+      "timestamp": "2026-10-15T08:30:00Z",
+      "device_status": "OK",
+      "weight_kg": 71.2,
+      "vitals": {
+        "heart_rate_bpm": 78,
+        "spo2_pct": 97.5,
+        "skin_temp_c": 36.6
+      },
+      "bia_single_freq_50khz": {
+        "resistance_ohm": 540.2,
+        "reactance_ohm": 46.8
+      },
+      "bia_multifreq_spectrum": {
+        "frequencies_khz": [5.0, 10.0, 50.0, 100.0, 250.0],
+        "resistance_array": [610.5, 585.0, 540.2, 512.8, 488.1],
+        "reactance_array": [22.4, 34.1, 46.8, 41.2, 29.5]
+      }
+    }
+  ]
+}
